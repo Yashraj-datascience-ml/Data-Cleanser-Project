@@ -2,17 +2,13 @@
 
 ### Data Preprocessing & Feature Engineering | Python Project
 
-\<p align="center">
-&#x20; \<strong>Turning Raw Patient Data into Clean, Reliable & Analysis-Ready Data\</strong>
-\</p>
+**Turning Raw Patient Data into Clean, Reliable & Analysis-Ready Data**
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?logo=python\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?logo=pandas)" />
-&#x20; \<img src="[https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?logo=numpy](https://img.shields.io/badge/NumPy-Numerical%20Computing-013243?logo=numpy)" />
-&#x20; \<img src="[https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?logo=scikitlearn&logoColor=white](https://img.shields.io/badge/Scikit--Learn-Machine%20Learning-F7931E?logo=scikitlearn\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Project-Data%20Science-success](https://img.shields.io/badge/Project-Data%20Science-success)" />
-\</p>
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-Data_Analysis-150458?logo=pandas)
+![NumPy](https://img.shields.io/badge/NumPy-Numerical_Computing-013243?logo=numpy)
+![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-Machine_Learning-F7931E?logo=scikitlearn&logoColor=white)
+![Project](https://img.shields.io/badge/Project-Data_Science-success)
 
 ---
 
@@ -35,35 +31,35 @@ The project demonstrates practical data cleaning techniques using Python librari
 
 **Dataset Name:** Patient Health Records
 
-| Feature        | Description                 | Data Type   |
-| -------------- | --------------------------- | ----------- |
-| patient_id     | Unique patient identifier   | Integer     |
-| age            | Patient age                 | Numerical   |
-| gender         | Male / Female               | Categorical |
-| region         | North / South / East / West | Categorical |
-| bmi            | Body Mass Index             | Float       |
-| blood_pressure | Blood pressure              | Float       |
-| cholesterol    | Cholesterol level           | Float       |
-| glucose        | Fasting glucose level       | Float       |
-| disease_risk   | 0 = Low, 1 = High           | Binary      |
+| Feature | Description | Data Type |
+|---|---|---|
+| patient_id | Unique patient identifier | Integer |
+| age | Patient age | Numerical |
+| gender | Male / Female | Categorical |
+| region | North / South / East / West | Categorical |
+| bmi | Body Mass Index | Float |
+| blood_pressure | Blood pressure | Float |
+| cholesterol | Cholesterol level | Float |
+| glucose | Fasting glucose level | Float |
+| disease_risk | 0 = Low, 1 = High | Binary |
 
-**Dataset Size:** 1,000 Records
+**Dataset Size:** 1,000 Records  
 **Total Features:** 9
 
 *Note: This is a synthetically generated dataset for educational and data science practice purposes. It does not contain real patient records.*
 
 ## 🛠️ Technologies & Tools
 
-| Technology       | Purpose                   |
-| ---------------- | ------------------------- |
-| Python           | Programming               |
-| Jupyter Notebook | Development Environment   |
-| Pandas           | Data Manipulation         |
-| NumPy            | Numerical Operations      |
-| Matplotlib       | Data Visualization        |
-| Seaborn          | Statistical Visualization |
-| Scikit-learn     | Missing Value Imputation  |
-| SciPy            | Statistical Analysis      |
+| Technology | Purpose |
+|---|---|
+| Python | Programming |
+| Jupyter Notebook | Development Environment |
+| Pandas | Data Manipulation |
+| NumPy | Numerical Operations |
+| Matplotlib | Data Visualization |
+| Seaborn | Statistical Visualization |
+| Scikit-learn | Missing Value Imputation |
+| SciPy | Statistical Analysis |
 
 ## 🔍 Project Implementation
 
@@ -86,14 +82,14 @@ The project demonstrates practical data cleaning techniques using Python librari
 
 The following techniques were implemented:
 
-| Technique                | Application                      |
-| ------------------------ | -------------------------------- |
-| Mean Imputation          | Numerical values                 |
-| Median Imputation        | Numerical values                 |
-| Mode Imputation          | Categorical values               |
+| Technique | Application |
+|---|---|
+| Mean Imputation | Numerical values |
+| Median Imputation | Numerical values |
+| Mode Imputation | Categorical values |
 | Random Sample Imputation | Numerical and categorical values |
-| KNN Imputer              | Numerical features               |
-| MICE Algorithm           | Numerical features               |
+| KNN Imputer | Numerical features |
+| MICE Algorithm | Numerical features |
 
 **Additional:** Missing indicator columns were created to preserve information about originally missing entries.
 
@@ -102,24 +98,22 @@ The following techniques were implemented:
 Four methods were implemented:
 
 **Z-Score Method**
-
 - Identifies extreme observations using standard deviations.
 - Uses an absolute Z-score threshold greater than 3.
 
 **IQR Method**
-
 - Uses Q1, Q3 and Interquartile Range.
 - Identifies potential outliers using quartile boundaries.
 
 **Percentile Method**
-
 - Uses the 1st and 99th percentiles.
 - Caps values outside selected boundaries.
 
 **Winsorization**
-
 - Limits extreme values using percentile boundaries.
 - Preserves the total number of observations.
+
+*Note: Percentile capping and Winsorization use similar percentile-based clipping in this implementation.*
 
 ### 5. Before vs After Comparison
 
@@ -143,54 +137,56 @@ The final dataset was prepared using:
 
 The repository includes visualizations generated during the project:
 
-- Missing Values in Patient Health Records
-- Distribution of Medical Attributes
-- Boxplot of Four Medical Attributes
-- Outliers Before Treatment
-- Outlier Treatment – Before vs After
+1. Missing Values in Patient Health Records
+2. Distribution of Medical Attributes
+3. Boxplot of Four Medical Attributes
+4. Outliers Before Treatment
+5. Outlier Treatment – Before vs After
 
 These visualizations help understand data quality and the impact of preprocessing techniques.
 
 ## 📁 Project Files
 
-| File                                           | Description                    |
-| ---------------------------------------------- | ------------------------------ |
-| `Data_Cleanser.ipynb`                          | Complete Python implementation |
-| `patient_health_records.csv`                   | Original synthetic dataset     |
-| `final_cleaned_patient_health_records.csv`     | Final cleaned dataset          |
-| `Boxplot of four medical attributes.png`       | Medical attribute boxplots     |
-| `Distribution of Medical Attributes.png`       | Distribution charts            |
-| `Missing Values in Patient Health Records.png` | Missing value visualization    |
-| `Outlier Treatment_Before vs After.png`        | Outlier treatment comparison   |
-| `outliers before treatment.png`                | Initial outlier visualization  |
+| File | Description |
+|---|---|
+| `Data_Cleanser.ipynb` | Complete Python implementation |
+| `patient_health_records.csv` | Original synthetic dataset |
+| `final_cleaned_patient_health_records.csv` | Final cleaned dataset |
+| `Boxplot of four medical attributes.png` | Medical attribute boxplots |
+| `Distribution of Medical Attributes.png` | Distribution charts |
+| `Missing Values in Patient Health Records.png` | Missing value visualization |
+| `Outlier Treatment_Before vs After.png` | Outlier treatment comparison |
+| `outliers before treatment.png` | Initial outlier visualization |
 
 ## ⚙️ How to Run This Project
 
-**Step 1:** Clone the repository.
+**Step 1: Clone the repository**
 
 ```bash
 git clone https://github.com/Yashraj-datascience-ml/Data-Cleanser-Project.git
 ```
 
-**Step 2:** Navigate to the project folder.
+**Step 2: Navigate to the project folder**
 
 ```bash
 cd Data-Cleanser-Project
 ```
 
-**Step 3:** Install the required libraries.
+**Step 3: Install the required libraries**
 
 ```bash
 pip install pandas numpy matplotlib seaborn scikit-learn scipy missingno
 ```
 
-**Step 4:** Open Jupyter Notebook.
+**Step 4: Open Jupyter Notebook**
 
 ```bash
 jupyter notebook
 ```
 
-**Step 5:** Open `Data_Cleanser.ipynb` and execute the cells in sequence.
+**Step 5: Run the notebook**
+
+Open `Data_Cleanser.ipynb` and execute the cells in sequence.
 
 *Note: The notebook uses relative file paths. Keep the notebook and dataset in the expected folder structure when running it locally, or adjust the paths accordingly.*
 
@@ -215,6 +211,8 @@ Data Science & Machine Learning Learner
 
 ---
 
-\<p align="center">   \<strong>DATA CLEANSER\</strong>\<br/>   Cleaning Data. Improving Quality. Enabling Better Analysis. \</p>
+### 🧹 DATA CLEANSER
 
-\<p align="center">   ⭐ If you find this project useful, feel free to explore the repository! \</p>
+**Cleaning Data. Improving Quality. Enabling Better Analysis.**
+
+⭐ If you find this project useful, feel free to explore the repository!
