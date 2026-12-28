@@ -95,8 +95,6 @@ The following techniques were implemented:
 
 ### 4. Outlier Detection & Treatment
 
-Four methods were implemented:
-
 **Z-Score Method**
 - Identifies extreme observations using standard deviations.
 - Uses an absolute Z-score threshold greater than 3.
@@ -133,17 +131,43 @@ The final dataset was prepared using:
 
 **Final Output:** `final_cleaned_patient_health_records.csv`
 
-## 📈 Project Visualizations
+---
 
-The repository includes visualizations generated during the project:
+## 📈 PROJECT VISUALIZATIONS
 
-1. Missing Values in Patient Health Records
-2. Distribution of Medical Attributes
-3. Boxplot of Four Medical Attributes
-4. Outliers Before Treatment
-5. Outlier Treatment – Before vs After
+The following graphs were generated during the Data Cleanser project using Python, Matplotlib and Seaborn.
 
-These visualizations help understand data quality and the impact of preprocessing techniques.
+### 1. Missing Values Analysis
+
+This visualization shows the missing values identified in the original patient health records dataset.
+
+![Missing Values in Patient Health Records](./Missing%20Values%20in%20Patient%20Health%20Records.png)
+
+### 2. Distribution of Medical Attributes
+
+Histograms help understand the distribution of BMI, Blood Pressure, Cholesterol and Glucose values.
+
+![Distribution of Medical Attributes](./Distribution%20of%20Medical%20Attributes.png)
+
+### 3. Boxplot of Medical Attributes
+
+Boxplots help identify potential extreme observations across four medical attributes.
+
+![Boxplot of Four Medical Attributes](./Boxplot%20of%20four%20medical%20attributes.png)
+
+### 4. Outliers Before Treatment
+
+This graph displays potential outliers in the original numerical medical attributes before treatment.
+
+![Outliers Before Treatment](./outliers%20before%20treatment.png)
+
+### 5. Outlier Treatment – Before vs After
+
+This visualization compares numerical attributes before and after Winsorization.
+
+![Outlier Treatment Before vs After](./Outlier%20Treatment_Before%20vs%20After.png)
+
+---
 
 ## 📁 Project Files
 
